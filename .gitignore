@@ -1,0 +1,14 @@
+*.o
+*.obj
+*.exe
+*.out
+*.app
+build/
+Debug/
+Release/
+x64/
+out/
+.vs/
+.vscode/
+.idea/
+*.user
